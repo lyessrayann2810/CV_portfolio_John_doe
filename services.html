@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — John Doe</title>
+  <meta name="description" content="Intégration, Responsive, SEO & Performance." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" href="public/favicon.ico">
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body class="bg-light text-body d-flex flex-column min-vh-100">
+<header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-uppercase" href="index.html">John <span class="text-primary">Doe</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <nav id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto text-uppercase">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="realisations.html">Réalisations</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<section class="py-5">
+  <div class="container">
+    <h1 class="mb-4">Services</h1>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <article class="card service h-100 p-4 text-center">
+          <i class="fa-solid fa-code fa-2xl mb-3"></i>
+          <h3 class="h5">Intégration HTML/CSS</h3>
+          <p>Maquettes fidèles, accessibilité, performance, W3C validé.</p>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="card service h-100 p-4 text-center">
+          <i class="fa-solid fa-mobile-screen-button fa-2xl mb-3"></i>
+          <h3 class="h5">Responsive Design</h3>
+          <p>Mobile-first, grilles Bootstrap, tests multi-navigateurs.</p>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="card service h-100 p-4 text-center">
+          <i class="fa-solid fa-magnifying-glass-chart fa-2xl mb-3"></i>
+          <h3 class="h5">SEO & Performance</h3>
+          <p>Balises méta, temps de chargement, bonnes pratiques Open Graph.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="bg-white border-top mt-auto">
+  <div class="container py-5">
+    <div class="row row-cols-1 row-cols-md-4 g-4">
+      <div>
+        <h5 class="fw-semibold">John Doe</h5>
+        <address class="mb-2">12 Rue Exemple, 75000 Paris</address>
+        <p class="mb-2">Tél : <a href="tel:+33123456789">01 23 45 67 89</a></p>
+        <div class="d-flex gap-3">
+          <a href="https://github.com/github-john-doe" target="_blank" rel="nofollow noopener" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+          <a href="https://twitter.com/" target="_blank" rel="nofollow noopener" aria-label="Twitter"><i class="fab fa-x-twitter fa-lg"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="nofollow noopener" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+        </div>
+      </div>
+      <div>
+        <h6 class="text-uppercase">Pages</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html" rel="nofollow">Mentions légales</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6 class="text-uppercase">Réalisations</h6>
+        <ul class="list-unstyled">
+          <li><a href="realisations.html#proj1">Landing SaaS</a></li>
+          <li><a href="realisations.html#proj2">Portfolio React</a></li>
+          <li><a href="realisations.html#proj3">Blog Statique</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6 class="text-uppercase">Blog</h6>
+        <ul class="list-unstyled">
+          <li><a href="blog.html#art1">Pourquoi Bootstrap ?</a></li>
+          <li><a href="blog.html#art2">Démarrer avec React</a></li>
+          <li><a href="blog.html#art3">SEO en 10 minutes</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="bg-light py-3 border-top">
+    <div class="container d-flex justify-content-between align-items-center">
+      <small>&copy; <span id="year"></span> John Doe. Tous droits réservés.</small>
+      <a id="backToTop" href="#" class="btn btn-sm btn-primary d-none">Haut de page</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

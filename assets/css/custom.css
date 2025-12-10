@@ -1,0 +1,26 @@
+:root{
+  --bg:#EEE;
+  --txt:#444;
+  --title:#1e1e1e;
+  --strong:#000;
+}
+
+body{
+  background: var(--bg);
+  color: var(--txt);
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+}
+
+h1, h2, h3{
+  font-weight: 700;
+}
+
+p{
+  line-height: 1.4;
+}
+
+/* Image utilitaire */
+.object-fit-cover{
+  object-fit: cover;
+}
+
